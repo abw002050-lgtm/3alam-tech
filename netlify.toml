@@ -14,7 +14,7 @@
 # 1) روابط GitHub Pages القديمة → Netlify
 # TOP-TEST
 [[redirects]]
-  from = "/shuroohat/2026/11/26/اختبار-قصير.html"
+  from = "/ascii-top-test-123.html"
   to = "/shuroohat/"
   status = 301
 
