@@ -5,3 +5,6 @@ _site/
 vendor/
 *.swp
 .DS_Store
+
+# إعدادات Bundler المحلية (ليست جزءاً من المشروع)
+.bundle/
