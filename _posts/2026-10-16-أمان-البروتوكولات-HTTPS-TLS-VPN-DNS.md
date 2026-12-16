@@ -3,7 +3,7 @@ title: "أمان البروتوكولات: HTTPS و TLS و VPN و DNS بالأم
 date: 2026-10-16
 description: "شرح مبسّط لبروتوكولات الحماية على الإنترنت — كيف يعمل HTTPS و TLS، الفرق بين VPN و DNS، ومتى تحتاج كلًّا منها."
 category: "أمان"
-tags: [أمان, HTTPS, TLS, VPN, DNS]
+tags: [أمان, HTTPS, TLS, VPN]
 redirect_from:
   - "/shuroohat/2025/10/16/أمان-البروتوكولات-HTTPS-TLS-VPN-DNS.html"
 ---

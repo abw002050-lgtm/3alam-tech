@@ -3,7 +3,7 @@ title: "ضبط إعدادات مودم تندا (Tenda) على يمن نت ADSL 
 date: 2026-11-24
 description: "دليل عملي ومفصّل لبرمجة وضبط إعدادات مودم Tenda (D301/D151/D120) للعمل على خدمة يمن نت ADSL في اليمن، مع شرح إدخال بيانات PPPoE، ضبط قيم VPI/VCI، تأمين الواي فاي، تغيير كلمة مرور صفحة المودم، وحل المشاكل الشائعة."
 category: "شروحات"
-tags: [Tenda, تندا, يمن-نت, ADSL, ضبط-مودم, VPI-VCI, PPPoE, DSL]
+tags: [Tenda, يمن-نت, ADSL, ضبط-مودم]
 keywords: "ضبط مودم تندا, Tenda D301, يمن نت ADSL, VPI VCI, PPPoE, 192.168.1.1, تأمين الواي فاي, إعدادات DSL"
 gradient: "linear-gradient(135deg, #059669 0%, #10b981 100%)"
 icon: "fa-solid fa-router"

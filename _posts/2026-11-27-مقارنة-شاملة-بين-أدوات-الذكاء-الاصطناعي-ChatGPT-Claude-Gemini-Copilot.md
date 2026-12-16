@@ -3,7 +3,7 @@ title: "مقارنة شاملة بين أدوات الذكاء الاصطناع�
 date: 2026-11-27
 description: "مقارنة تفصيلية بين أشهر أدوات الذكاء الاصطناعي لعام 2026 — ChatGPT وClaude وGemini وCopilot. قارن الميزات، الأسعار، نقاط القوة والضعف، وأيها الأنسب لاستخدامك (كتابة، برمجة، تحليل، عربي)."
 category: "ذكاء اصطناعي"
-tags: [ذكاء-اصطناعي, ChatGPT, Claude, Gemini, Copilot, مقارنة, AI-tools]
+tags: [ذكاء-اصطناعي, ChatGPT, Claude, Gemini]
 keywords: "مقارنة ChatGPT Claude Gemini, أفضل ذكاء اصطناعي, ChatGPT vs Claude, Gemini AI, Copilot, أدوات AI مجانية, الذكاء الاصطناعي بالعربي"
 gradient: "linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%)"
 icon: "fa-solid fa-scale-balanced"

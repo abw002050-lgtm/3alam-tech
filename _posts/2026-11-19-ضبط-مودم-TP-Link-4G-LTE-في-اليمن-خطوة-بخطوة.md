@@ -3,7 +3,7 @@ title: "ضبط مودم TP-Link 4G LTE في اليمن خطوة بخطوة: من
 date: 2026-11-19
 description: "دليل عملي تفصيلي لضبط مودمات TP-Link 4G LTE (Archer MR/MR_series) في اليمن: تركيب الشريحة، الدخول لصفحة الإدارة، إعداد APN لكل مشغل (يمن موبايل، يو، MTN، سبأفون)، ضبط الواي فاي، وحل المشاكل الشائعة."
 category: "شروحات"
-tags: [TP-Link, مودم-الفورجي, مودم-الديسل, 4G, LTE, اليمن, ضبط-مودم, APN, يمن-موبايل, MTN]
+tags: [TP-Link, 4G, اليمن, ضبط-مودم]
 gradient: "linear-gradient(135deg, #0d9488 0%, #0f766e 100%)"
 icon: "fa-wifi"
 keywords: "ضبط مودم TP-Link اليمن, TP-Link 4G LTE, Archer MR500, إعدادات APN TP-Link, صفحة إدارة TP-Link, ضبط مودم تي بي لينك, 192.168.1.1 TP-Link"

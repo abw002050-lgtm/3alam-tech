@@ -3,7 +3,7 @@ title: "فن كتابة البرومبت (Prompt Engineering) — الدليل �
 date: 2026-11-28
 description: "دليل شامل وعملي لإتقان فن كتابة البرومبت (Prompt Engineering) — القواعد، التقنيات المتقدمة، صيغ جاهزة، وأمثلة قبل/بعد لتحسين نتائج ChatGPT وClaude وGemini. تعلّم كيف تحصل على أفضل إجابات من الذكاء الاصطناعي."
 category: "ذكاء اصطناعي"
-tags: [ذكاء-اصطناعي, Prompt-Engineering, البرومبت, ChatGPT, Claude, تقنيات-AI]
+tags: [ذكاء-اصطناعي, Prompt-Engineering, البرومبت, ChatGPT]
 keywords: "كتابة البرومبت, Prompt Engineering, كيف أكتب برومبت, تقنيات البرومبت, صياغة الأوامر للذكاء الاصطناعي, أمثلة برومبت, ChatGPT prompts"
 gradient: "linear-gradient(135deg, #f59e0b 0%, #ef4444 100%)"
 icon: "fa-solid fa-wand-magic-sparkles"
