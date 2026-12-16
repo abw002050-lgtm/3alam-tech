@@ -70,3 +70,8 @@ exclude:
   - node_modules
   - .gitignore
   - vendor
+
+# ملفات يجب نشرها رغم أن اسمها يبدأ بشرطة سفلية (Jekyll يتجاهلها افتراضيًا)
+# _redirects: يقرأه Netlify لتطبيق تحويلات 301 على الروابط القديمة
+include:
+  - _redirects

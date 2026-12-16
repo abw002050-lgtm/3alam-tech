@@ -1,10 +1,119 @@
 [build]
-  command = "bundle exec jekyll build --config _config.yml,_config_netlify.yml"
+  command = "bundle exec jekyll build --config _config.yml,_config_netlify.yml && python3 scripts/indexnow_notify.py"
   publish = "_site"
 
 [build.environment]
   JEKYLL_ENV = "production"
   RUBY_VERSION = "3.2.2"
+
+# ===== تحويلات 301 للروابط القديمة (مرآة القواعد في _redirects) =====
+# Netlify يقرأ netlify.toml من جذر المستودع مباشرة، لذا تعمل هذه القواعد
+# حتى لو لم يُنشر ملف _redirects داخل _site. هذا يمنع "404" الذي كان
+# يُوقف فهرسة Google Search Console للروابط القديمة.
+
+# 1) روابط GitHub Pages القديمة → Netlify
+[[redirects]]
+  from = "/3alam-tech/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/3alam-tech/*"
+  to = "/:splat"
+  status = 301
+
+# 2) مقالات 2025 التي تغيّر تاريخها → العنوان الجديد (نقل link juice)
+[[redirects]]
+  from = "/shuroohat/2025/10/16/أمان-البروتوكولات-HTTPS-TLS-VPN-DNS.html"
+  to = "/shuroohat/2026/10/16/أمان-البروتوكولات-HTTPS-TLS-VPN-DNS.html"
+  status = 301
+
+[[redirects]]
+  from = "/shuroohat/2025/10/22/شرح-WiFi-خطوة-بخطوة-الإعداد-وحل-المشاكل.html"
+  to = "/shuroohat/2026/10/22/شرح-WiFi-خطوة-بخطوة-الإعداد-وحل-المشاكل.html"
+  status = 301
+
+[[redirects]]
+  from = "/shuroohat/2025/11/11/ما-الذي-تعرفه-عنك-التطبيقات-أثناء-نومك-كيف-تتحكم-في-بيانات-الخلفية.html"
+  to = "/shuroohat/2026/11/16/ما-الذي-تعرفه-عنك-التطبيقات-أثناء-نومك-كيف-تتحكم-في-بيانات-الخلفية.html"
+  status = 301
+
+[[redirects]]
+  from = "/shuroohat/2025/10/20/تردد-2-4-جيجاهرتز-مشاكل-WiFi-على-الهاتف.html"
+  to = "/shuroohat/2026/11/26/بطء-واي-فاي-تردد-2-4-جيجاهرتز-تشخيص-الشبكة-وضبطها.html"
+  status = 301
+
+[[redirects]]
+  from = "/shuroohat/2025/11/26/بطء-واي-فاي-تردد-2-4-جيجاهرتز-تشخيص-الشبكة-وضبطها.html"
+  to = "/shuroohat/2026/11/26/بطء-واي-فاي-تردد-2-4-جيجاهرتز-تشخيص-الشبكة-وضبطها.html"
+  status = 301
+
+[[redirects]]
+  from = "/shuroohat/2025/10/26/آمن-إنترنت-البريد-HTML-CSS-JavaScript.html"
+  to = "/shuroohat/2025/02/26/دخول-عالم-الويب-HTML-CSS-JavaScript.html"
+  status = 301
+
+# 3) شبكة أمان: أي مقال بتاريخ قديم غير موجود → فهرس الشروحات
+[[redirects]]
+  from = "/shuroohat/2025/10/*"
+  to = "/shuroohat/"
+  status = 301
+
+[[redirects]]
+  from = "/shuroohat/2025/11/*"
+  to = "/shuroohat/"
+  status = 301
+
+[[redirects]]
+  from = "/shuroohat/2025/12/*"
+  to = "/shuroohat/"
+  status = 301
+
+# 4) أشهر غائبة من 2026 (لا مقالات بها في الموقع)
+[[redirects]]
+  from = "/shuroohat/2026/01/*"
+  to = "/shuroohat/"
+  status = 301
+
+[[redirects]]
+  from = "/shuroohat/2026/02/*"
+  to = "/shuroohat/"
+  status = 301
+
+[[redirects]]
+  from = "/shuroohat/2026/03/*"
+  to = "/shuroohat/"
+  status = 301
+
+[[redirects]]
+  from = "/shuroohat/2026/04/*"
+  to = "/shuroohat/"
+  status = 301
+
+[[redirects]]
+  from = "/shuroohat/2026/05/*"
+  to = "/shuroohat/"
+  status = 301
+
+[[redirects]]
+  from = "/shuroohat/2026/06/*"
+  to = "/shuroohat/"
+  status = 301
+
+[[redirects]]
+  from = "/shuroohat/2026/07/*"
+  to = "/shuroohat/"
+  status = 301
+
+[[redirects]]
+  from = "/shuroohat/2026/08/*"
+  to = "/shuroohat/"
+  status = 301
+
+[[redirects]]
+  from = "/shuroohat/2026/09/*"
+  to = "/shuroohat/"
+  status = 301
 
 # رؤوس أمان + SEO إضافية
 [[headers]]

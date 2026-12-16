@@ -18,13 +18,13 @@ keywords: "أخبار تقنية, ذكاء اصطناعي, أمان رقمي, خ
 
 <section id="all">
   <div class="container">
+    {% assign akhbar_posts = site.posts | where: "category", "أخبار تقنية" %}
     <div class="section-title reveal">
       <h2>كل المقالات</h2>
-      <p>{{ site.categories.أخبار-تقنية.size | default: site.posts.size }} مقالًا تقنيًا</p>
+      <p>{{ akhbar_posts.size | default: site.posts.size }} مقالًا تقنيًا</p>
       <div class="line"></div>
     </div>
 
-    {% assign akhbar_posts = site.posts | where: "category", "أخبار تقنية" %}
     {% if akhbar_posts.size > 0 %}
     <div class="content-grid" id="postsGrid">
       {% for post in akhbar_posts %}

@@ -8,8 +8,8 @@
   <meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
   <meta name="keywords" content="{% if page.tags %}{{ page.tags | join: ', ' }}, {% endif %}{% if page.category %}{{ page.category }}, {% endif %}عالم تقني, شروحات تقنية, تطبيقات, برمجة, أندرويد, شبكات, أدوات تقنية, عاصم محمد, اليمن">
   <meta name="author" content="{{ site.author }}">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <meta name="googlebot" content="index, follow">
+  <meta name="robots" content="{% if page.noindex %}noindex, follow{% else %}index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1{% endif %}">
+  <meta name="googlebot" content="{% if page.noindex %}noindex, follow{% else %}index, follow{% endif %}">
   <meta name="theme-color" content="#6366f1">
   <meta name="language" content="Arabic">
   <meta name="geo.region" content="YE">
