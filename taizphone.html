@@ -58,6 +58,67 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="/assets/css/style.css">
   <link rel="stylesheet" href="/assets/css/taizphone.css">
+
+  <style>
+    .taiz-downloads {
+      display: grid !important;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)) !important;
+      gap: 14px !important;
+      margin: 22px 0 !important;
+    }
+    .taiz-dl {
+      display: flex !important;
+      align-items: center !important;
+      gap: 12px !important;
+      padding: 15px 18px !important;
+      border-radius: 16px !important;
+      text-decoration: none !important;
+      color: #ffffff !important;
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.18) !important;
+      border: 1px solid rgba(255, 255, 255, 0.22) !important;
+      transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+    }
+    .taiz-dl:hover {
+      transform: translateY(-2px) !important;
+      box-shadow: 0 14px 28px rgba(15, 23, 42, 0.26) !important;
+    }
+    .taiz-dl--telegram {
+      background: linear-gradient(135deg, #0284c7 0%, #0ea5e9 100%) !important;
+    }
+    .taiz-dl--drive {
+      background: linear-gradient(135deg, #059669 0%, #16a34a 100%) !important;
+    }
+    .taiz-dl-icon {
+      width: 44px !important;
+      height: 44px !important;
+      border-radius: 12px !important;
+      background: rgba(255, 255, 255, 0.2) !important;
+      display: grid !important;
+      place-items: center !important;
+      font-size: 1.35rem !important;
+      flex-shrink: 0 !important;
+    }
+    .taiz-dl-info {
+      display: flex !important;
+      flex-direction: column !important;
+      text-align: right !important;
+      flex: 1 !important;
+    }
+    .taiz-dl-info strong {
+      font-size: 1.05rem !important;
+      font-weight: 800 !important;
+      color: #ffffff !important;
+    }
+    .taiz-dl-info small {
+      font-size: 0.85rem !important;
+      color: rgba(255, 255, 255, 0.92) !important;
+    }
+    .taiz-dl-arrow {
+      color: #ffffff !important;
+      font-size: 1rem !important;
+    }
+  </style>
+
   <link rel="alternate" type="application/rss+xml" title="عالم تقني" href="/feed.xml">
   <!-- PWA + SEO speed -->
   <link rel="manifest" href="/manifest.json">
