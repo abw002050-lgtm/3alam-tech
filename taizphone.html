@@ -2,157 +2,327 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
+  <!-- تفعيل JavaScript: يجعل عناصر الظهور تبدأ مخفية ثم تُكشف بالتمرير (مع بقائها ظاهرة إن تعطّل JS) -->
+  <script>document.documentElement.classList.add('js');</script>
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>تطبيق تعز فون بلاس — كاشف الأرقام اليمنية | عالم تقني</title>
-  <meta name="description" content="تطبيق تعز فون بلاس التجريبي لكشف الأرقام اليمنية بالاسم أو الرقم، يعمل بالكامل بدون إنترنت وبدون أي أذونات أو رفع للبيانات. تصميم وتطوير: عاصم محمد.">
-  <meta property="og:title" content="تطبيق تعز فون بلاس — عالم تقني">
-  <meta property="og:description" content="كاشف الأرقام اليمنية بدون إنترنت وبخصوصية تامة. الإصدار التجريبي 25/12/2026م.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://3alam-tech.netlify.app/taizphone.html">
+  <title>تعز فون بلاس — الإصدار التجريبي متاح الآن | كاشف الأرقام اليمنية بدون إنترنت — عالم تقني</title>
+  <meta name="description" content="تعز فون بلاس: الإصدار التجريبي متاح للتحميل. كاشف الأرقام اليمنية يعمل بالكامل بدون إنترنت، ابحث بالاسم لتظهر أرقامه أو بالرقم لتظهر أسماء أصحابه — بدون أذونات ودون رفع أي بيانات.">
+  <meta name="keywords" content="عالم تقني, شروحات تقنية, تطبيقات, برمجة, أندرويد, شبكات, أدوات تقنية, عاصم محمد, اليمن">
+  <meta name="author" content="عاصم محمد">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow">
+  <meta name="theme-color" content="#6366f1">
+  <meta name="language" content="Arabic">
+  <meta name="geo.region" content="YE">
+  <meta name="geo.placename" content="Yemen">
   <link rel="canonical" href="https://3alam-tech.netlify.app/taizphone.html">
+  <!-- favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>💻</text></svg>">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="تعز فون بلاس — الإصدار التجريبي متاح الآن">
+  <meta property="og:description" content="تعز فون بلاس: الإصدار التجريبي متاح للتحميل. كاشف الأرقام اليمنية يعمل بالكامل بدون إنترنت، ابحث بالاسم لتظهر أرقامه أو بالرقم لتظهر أسماء أصحابه — بدون أذونات ودون رفع أي بيانات.">
+  <meta property="og:url" content="https://3alam-tech.netlify.app/taizphone.html">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:site_name" content="عالم تقني">
+  <meta property="og:updated_time" content="">
 
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="تعز فون بلاس — الإصدار التجريبي متاح الآن">
+  <meta name="twitter:description" content="تعز فون بلاس: الإصدار التجريبي متاح للتحميل. كاشف الأرقام اليمنية يعمل بالكامل بدون إنترنت، ابحث بالاسم لتظهر أرقامه أو بالرقم لتظهر أسماء أصحابه — بدون أذونات ودون رفع أي بيانات.">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "عالم تقني",
+    "alternateName": ["عالم تقني", "3alam-tech", "Tech World"],
+    "url": "https://3alam-tech.netlify.app/",
+    "description": "منصة تقدّم خدمات تقنية وبرمجية متعددة: تطبيقات، شروحات، مقالات تقنية، وأدوات عصرية.",
+    "inLanguage": "ar",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://3alam-tech.netlify.app/?s={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/taizphone.css">
+  <link rel="alternate" type="application/rss+xml" title="عالم تقني" href="/feed.xml">
+  <!-- PWA + SEO speed -->
+  <link rel="manifest" href="/manifest.json">
+  <meta name="application-name" content="عالم تقني">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="عالم تقني">
+  <!-- مفتاح IndexNow لتبليغ محركات البحث تلقائياً -->
+  <meta name="indexnow-key" content="ff23a3253b51844954e5d18c140e04f7">
+  <!-- نشر محتوى موحد لـ Google (ملف تفعيل أدوات مشرفي المواقع) -->
+  <meta name="yandex-verification" content="">
+  <meta name="msvalidate.01" content="">
+  <!-- كود توثيق ملكية Google Search Console -->
+  <meta name="google-site-verification" content="_oS6oiOI_36iKO8XzB5lv-B344ALBtfVy0SyHdoqbfg" />
+  <!-- Service Worker لتسريع الموقع -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function() {
+        navigator.serviceWorker.register('/sw.js').catch(function(){});
+      });
+    }
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "تعز فون بلاس",
+    "alternateName": "Taiz Phone Plus",
     "operatingSystem": "Android",
     "applicationCategory": "UtilitiesApplication",
-    "softwareVersion": "Beta (2026-12-25)",
+    "description": "كاشف الأرقام اليمنية: البحث بالاسم أو الرقم بدون إنترنت، دون أذونات ودون رفع أي بيانات.",
     "datePublished": "2026-12-25",
-    "author": {
-      "@type": "Person",
-      "name": "عاصم محمد"
-    },
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "YER"
-    },
-    "url": "https://3alam-tech.netlify.app/taizphone.html",
+    "dateModified": "2026-12-25",
+    "inLanguage": "ar",
+    "author": {"@type": "Person", "name": "عاصم محمد"},
     "downloadUrl": "https://t.me/alamtech3/6",
-    "description": "تطبيق كاشف الأرقام اليمنية يعمل بالكامل بدون إنترنت ولا يطلب أي أذونات ولا يرفع أي بيانات."
+    "isAccessibleForFree": true,
+    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
   }
   </script>
-
-  <style>
-    :root {
-      --bg: #0b1020;
-      --card: #131b33;
-      --text: #eef2ff;
-      --muted: #a5b4fc;
-      --accent: #38bdf8;
-      --accent-2: #22c55e;
-      --border: rgba(255,255,255,0.12);
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-    }
-    .wrap { max-width: 920px; margin: 0 auto; padding: 24px 16px 56px; }
-    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
-    .brand { font-weight: 800; font-size: 1.25rem; color: var(--text); text-decoration: none; }
-    .nav a { color: var(--muted); text-decoration: none; margin-inline-start: 14px; font-size: 0.95rem; }
-    .hero { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 28px 22px; }
-    .badge { display: inline-block; background: rgba(34,197,94,0.16); color: #86efac; border: 1px solid rgba(34,197,94,0.35); padding: 4px 12px; border-radius: 999px; font-size: 0.9rem; font-weight: 700; }
-    h1 { margin: 14px 0 8px; font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.3; }
-    .meta { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 22px; color: var(--muted); font-size: 0.95rem; }
-    .meta span { background: rgba(255,255,255,0.05); padding: 6px 12px; border-radius: 10px; border: 1px solid var(--border); }
-    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
-    .btn { display: inline-block; padding: 12px 18px; border-radius: 12px; text-decoration: none; font-weight: 700; }
-    .btn-primary { background: var(--accent); color: #061224; }
-    .btn-secondary { background: rgba(255,255,255,0.08); color: var(--text); border: 1px solid var(--border); }
-    .section { margin-top: 24px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px; }
-    .section h2 { margin: 0 0 12px; font-size: 1.3rem; color: var(--accent); }
-    .privacy-box { border-right: 4px solid var(--accent-2); padding-inline-start: 14px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
-    .item { background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
-    .item h3 { margin: 0 0 6px; font-size: 1.05rem; }
-    ol { margin: 0; padding-inline-start: 20px; }
-    .share { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
-    .share a { background: rgba(255,255,255,0.06); color: var(--text); border: 1px solid var(--border); padding: 8px 14px; border-radius: 10px; text-decoration: none; font-size: 0.92rem; }
-    footer { text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 34px; }
-  </style>
 </head>
-<body>
-  <div class="wrap">
-    <header class="topbar">
-      <a class="brand" href="https://3alam-tech.netlify.app/">عالم تقني</a>
-      <nav class="nav">
-        <a href="https://3alam-tech.netlify.app/">الرئيسية</a>
-        <a href="https://t.me/alamtech3">قناة التلجرام</a>
-      </nav>
-    </header>
 
-    <main>
-      <section class="hero">
-        <span class="badge">متاح الآن — الإصدار التجريبي</span>
-        <h1>تطبيق تعز فون بلاس</h1>
-        <p>كاشف الأرقام اليمنية: ابحث بالاسم فتظهر جميع أرقامه، أو ابحث بالرقم فتظهر أسماء أصحابه — يعمل بالكامل بدون إنترنت وبخصوصية تامة.</p>
+<body style="padding-bottom: 80px;">
+  <a href="#main" class="skip-link">تخطّي إلى المحتوى الرئيسي</a>
 
-        <div class="meta">
-          <span>تاريخ الإصدار: 25 / 12 / 2026م</span>
-          <span>تصميم وتطوير: عاصم محمد</span>
-          <span>النظام: أندرويد</span>
-        </div>
-
-        <div class="actions">
-          <a class="btn btn-primary" href="https://t.me/alamtech3/6" target="_blank" rel="noopener">تحميل التطبيق (تلجرام)</a>
-          <a class="btn btn-secondary" href="https://drive.google.com/file/d/1F-GeJe4uz3JfKavqDolpn4Sws9eHwQgi/view?usp=drivesdk" target="_blank" rel="noopener">تحميل قواعد البيانات (Google Drive)</a>
-        </div>
-      </section>
-
-      <section class="section privacy-box">
-        <h2>خصوصيتك أولاً</h2>
-        <p>هذا التطبيق يعمل بشكل كامل بدون انترنت تطبيق لايقوم بتحميل جهات اتصالك أبداً ولايرفع اي معلومات ولا يطلب أي أذونات.</p>
-      </section>
-
-      <section class="section">
-        <h2>ماذا يقدم التطبيق؟</h2>
-        <div class="grid">
-          <div class="item">
-            <h3>بحث عبر الاسم</h3>
-            <p>إظهار أرقام الشخص في شبكات الاتصال اليمنية والهاتف الثابت ضمن قاعدة بيانات محلية.</p>
-          </div>
-          <div class="item">
-            <h3>بحث عبر الرقم</h3>
-            <p>إظهار الأسماء المرتبطة بالرقم مع توضيح الشبكة المشغّلة بشكل فوري.</p>
-          </div>
-          <div class="item">
-            <h3>أداء بلا إنترنت</h3>
-            <p>لا يحتاج إلى خوادم خارجية أو اتصال بالشبكة لإجراء عمليات البحث.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section">
-        <h2>طريقة التثبيت</h2>
-        <ol>
-          <li>حمّل التطبيق عبر تلجرام من زر «تحميل التطبيق».</li>
-          <li>حمّل ملف قواعد البيانات من Google Drive عبر زر «تحميل قواعد البيانات».</li>
-          <li>ثبّت التطبيق، ثم افتحه واختر استيراد ملف قاعدة البيانات.</li>
-          <li>ابدأ البحث بالاسم أو الرقم بدون إنترنت وبدون أي أذونات.</li>
-        </ol>
-      </section>
-
-      <section class="section">
-        <h2>شارك التطبيق</h2>
-        <div class="share">
-          <a href="https://wa.me/?text=%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%AA%D8%B9%D8%B2%20%D9%81%D9%88%D9%86%20%D8%A8%D9%84%D8%A7%D8%B3%20https%3A%2F%2F3alam-tech.netlify.app%2Ftaizphone.html" target="_blank" rel="noopener">واتساب</a>
-          <a href="https://t.me/share/url?url=https%3A%2F%2F3alam-tech.netlify.app%2Ftaizphone.html&text=%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%AA%D8%B9%D8%B2%20%D9%81%D9%88%D9%86%20%D8%A8%D9%84%D8%A7%D8%B3" target="_blank" rel="noopener">تلجرام</a>
-          <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2F3alam-tech.netlify.app%2Ftaizphone.html&text=%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%AA%D8%B9%D8%B2%20%D9%81%D9%88%D9%86%20%D8%A8%D9%84%D8%A7%D8%B3" target="_blank" rel="noopener">X</a>
-          <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2F3alam-tech.netlify.app%2Ftaizphone.html" target="_blank" rel="noopener">فيسبوك</a>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      © 2026 عالم تقني — تصميم وتطوير: عاصم محمد
-    </footer>
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="/" class="logo">عالم تقني</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="/">الرئيسية</a></li>
+      <li><a href="/tawabeek/">تطبيقات</a></li>
+      <li><a href='/taizphone'>تعز فون</a></li>
+      <li class="nav-dropdown">
+        <a href="/shuroohat/">شروحات <i class="fa-solid fa-chevron-down nav-drop-icon"></i></a>
+        <ul class="nav-dropdown-menu">
+          <li><a href="/android/"><i class="fa-solid fa-mobile-screen"></i> أندرويد</a></li>
+          <li><a href="/network/"><i class="fa-solid fa-wifi"></i> شبكات</a></li>
+          <li><a href="/programming/"><i class="fa-solid fa-code"></i> برمجة</a></li>
+          <li><a href="/ai/"><i class="fa-solid fa-robot"></i> ذكاء اصطناعي</a></li>
+          <li><a href="/security/"><i class="fa-solid fa-shield-halved"></i> أمان</a></li>
+        </ul>
+      </li>
+      <li><a href="/akhbar/">أخبار تقنية</a></li>
+      <li><a href="/about/">عن الموقع</a></li>
+      <li><a href="/#contact">تواصل</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="/shuroohat/#search" class="nav-search" aria-label="بحث في الشروحات" title="بحث في الشروحات">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </a>
+      <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="القائمة">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
   </div>
+</nav>
+<div class="nav-overlay" id="navOverlay"></div>
+
+  <main id="main">
+  <section class="taiz-hero">
+    <div class="taiz-back">
+      <a href="/">
+        <i class="fa-solid fa-arrow-right"></i> العودة إلى الصفحة الرئيسية
+      </a>
+    </div>
+
+    <span class="taiz-badge"><span class="taiz-dot" aria-hidden="true"></span> متاح الآن — الإصدار التجريبي</span>
+    <h1>تطبيق <span>تعز فون بلاس</span></h1>
+    <p class="taiz-subtitle">
+      كاشف الأرقام اليمنية: ابحث بالاسم فتظهر جميع أرقامه، أو ابحث بالرقم فتظهر أسماء أصحابه — يعمل بالكامل بدون إنترنت، وبخصوصية تامة.
+    </p>
+
+    <div class="taiz-meta">
+      <span><i class="fa-solid fa-calendar-days"></i> تاريخ الإصدار: 25 / 12 / 2026م</span>
+      <span><i class="fa-solid fa-user-pen"></i> تصميم وتطوير: عاصم محمد</span>
+      <span><i class="fa-brands fa-android"></i> أندرويد</span>
+    </div>
+
+    <div class="taiz-downloads">
+      <a class="taiz-dl taiz-dl--telegram" href="https://t.me/alamtech3/6" target="_blank" rel="noopener">
+        <span class="taiz-dl-icon"><i class="fa-brands fa-telegram"></i></span>
+        <span class="taiz-dl-info">
+          <strong>تحميل التطبيق</strong>
+          <small>عبر تلجرام — النسخة التجريبية</small>
+        </span>
+        <i class="fa-solid fa-arrow-left taiz-dl-arrow" aria-hidden="true"></i>
+      </a>
+      <a class="taiz-dl taiz-dl--drive" href="https://drive.google.com/file/d/1F-GeJe4uz3JfKavqDolpn4Sws9eHwQgi/view?usp=drivesdk" target="_blank" rel="noopener">
+        <span class="taiz-dl-icon"><i class="fa-solid fa-database"></i></span>
+        <span class="taiz-dl-info">
+          <strong>تحميل قواعد البيانات</strong>
+          <small>عبر Google Drive</small>
+        </span>
+        <i class="fa-solid fa-arrow-left taiz-dl-arrow" aria-hidden="true"></i>
+      </a>
+    </div>
+
+    <ul class="taiz-highlights">
+      <li>بحث عبر الاسم</li>
+      <li>بحث عبر الرقم</li>
+      <li>جميع شركات الاتصال والهاتف الثابت</li>
+      <li>بدون إنترنت</li>
+    </ul>
+  </section>
+
+  <section style="padding-top: 0;">
+    <div class="taiz-box">
+      <h2>🔒 خصوصيتك أولاً</h2>
+      <p>تطبيق تعز فون بلاس مصمم ليعمل محلياً على هاتفك، دون أي اتصال بالإنترنت أو جمع للبيانات.</p>
+      <div class="taiz-privacy">
+        <ul>
+          <li>يعمل بشكل كامل بدون إنترنت.</li>
+          <li>لا يرفع أي معلومات أو بيانات.</li>
+          <li>لا يقوم بتحميل جهات اتصالك أبداً.</li>
+          <li>لا يطلب أي أذونات.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2 class="taiz-features-title">ماذا يقدم التطبيق؟</h2>
+    <div class="taiz-features">
+      <div class="taiz-card">
+        <h3>🔍 بحث عبر الاسم</h3>
+        <p>اكتب اسم الشخص فيظهر لك التطبيق جميع أرقامه دفعة واحدة — موبايل في كل شركات الاتصالات اليمنية، إضافة إلى أرقام الهاتف الثابت.</p>
+      </div>
+      <div class="taiz-card">
+        <h3>📞 بحث عبر الرقم</h3>
+        <p>أدخل الرقم لتظهر لك أسماء أصحابه كاملة، مع معرفة الشركة المشغّلة: يمن موبايل، سبأفون، MTN، أو الهاتف الثابت.</p>
+      </div>
+      <div class="taiz-card">
+        <h3>📇 تغطية شاملة</h3>
+        <p>قاعدة بيانات محلية تجمع أرقام جميع شركات الاتصال في اليمن مع أرقام الهاتف الثابت، في مكان واحد.</p>
+      </div>
+      <div class="taiz-card">
+        <h3>⚡ أداء فائق بلا إنترنت</h3>
+        <p>يعمل التطبيق كلياً خارج التغطية، وتعتمد عمليات البحث على قواعد بيانات محلية سريعة ومضغوطة.</p>
+      </div>
+      <div class="taiz-card">
+        <h3>🛡️ أمان وخصوصية تامة</h3>
+        <p>بياناتك خط أحمر. لا يتم استخدام أي خوادم خارجية، ولا جمع أو رفع أي معلومات خاصة بك مطلقاً.</p>
+      </div>
+      <div class="taiz-card">
+        <h3>📱 خفيف على هاتفك</h3>
+        <p>واجهة عربية بسيطة وسريعة تناسب جميع هواتف أندرويد، مع بحث فوري داخل قاعدة البيانات المحلية.</p>
+      </div>
+    </div>
+
+    <h2 class="taiz-features-title">طريقة التثبيت</h2>
+    <div class="taiz-steps">
+      <div class="taiz-step">
+        <b>1</b>
+        <p>حمّل التطبيق عبر تلجرام من زر «تحميل التطبيق» أعلاه.</p>
+      </div>
+      <div class="taiz-step">
+        <b>2</b>
+        <p>حمّل ملف قواعد البيانات من Google Drive عبر زر «تحميل قواعد البيانات».</p>
+      </div>
+      <div class="taiz-step">
+        <b>3</b>
+        <p>ثبّت التطبيق، ثم افتحه واختر استيراد ملف قاعدة البيانات.</p>
+      </div>
+      <div class="taiz-step">
+        <b>4</b>
+        <p>ابدأ البحث بالاسم أو الرقم — بدون إنترنت وبدون أي أذونات.</p>
+      </div>
+    </div>
+
+    <div class="taiz-share">
+      <h2 class="taiz-features-title" style="margin-top: 0;">شارك التطبيق مع أصدقائك</h2>
+      <p style="color: var(--text-muted); margin: 0;">ساعد غيرك في الوصول إلى أرقامه بسهولة — انسخ الرابط أو شاركه مباشرة.</p>
+      <div class="taiz-share-btns">
+        <a href="https://api.whatsapp.com/send?text=%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%AA%D8%B9%D8%B2%20%D9%81%D9%88%D9%86%20%D8%A8%D9%84%D8%A7%D8%B3%20%D9%84%D9%84%D8%A8%D8%AD%D8%AB%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A3%D8%B1%D9%82%D8%A7%D9%85%20%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%8A%D8%A9%20%D8%A8%D8%AF%D9%88%D9%86%20%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA%3A%20https%3A%2F%2F3alam-tech.netlify.app%2Ftaizphone.html" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> واتساب
+        </a>
+        <a href="https://t.me/share/url?url=https%3A%2F%2F3alam-tech.netlify.app%2Ftaizphone.html&text=%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%AA%D8%B9%D8%B2%20%D9%81%D9%88%D9%86%20%D8%A8%D9%84%D8%A7%D8%B3" target="_blank" rel="noopener">
+          <i class="fa-brands fa-telegram"></i> تلجرام
+        </a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2F3alam-tech.netlify.app%2Ftaizphone.html&text=%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%AA%D8%B9%D8%B2%20%D9%81%D9%88%D9%86%20%D8%A8%D9%84%D8%A7%D8%B3" target="_blank" rel="noopener">
+          <i class="fa-brands fa-x-twitter"></i> X
+        </a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2F3alam-tech.netlify.app%2Ftaizphone.html" target="_blank" rel="noopener">
+          <i class="fa-brands fa-facebook-f"></i> فيسبوك
+        </a>
+      </div>
+    </div>
+
+    <div class="taiz-box" style="margin-top: 40px;">
+      <h2>🌐 عالم تقني</h2>
+      <p>تابع أحدث التطبيقات والشروحات التقنية من عالم تقني.</p>
+      <p style="margin-top: 14px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+        <a class="btn btn-primary" href="https://t.me/alamtech3" target="_blank" rel="noopener">
+          <i class="fa-brands fa-telegram"></i> قناة عالم تقني
+        </a>
+        <a class="btn btn-outline" href="https://3alam-tech.netlify.app/" target="_blank" rel="noopener">
+          <i class="fa-solid fa-globe"></i> موقع عالم تقني
+        </a>
+      </p>
+    </div>
+
+    <div class="taiz-back taiz-back-bottom">
+      <a href="/">
+        <i class="fa-solid fa-arrow-right"></i> العودة إلى الصفحة الرئيسية
+      </a>
+    </div>
+  </section>
+</main>
+  <footer>
+  <nav class="footer-nav" aria-label="روابط سريعة">
+    <div class="footer-col">
+      <h4>الأقسام</h4>
+      <a href="/shuroohat/">الشروحات</a>
+      <a href="/tawabeek/">التطبيقات</a>
+      <a href="/akhbar/">أخبار تقنية</a>
+      <a href="/about/">عن الموقع</a>
+    </div>
+    <div class="footer-col">
+      <h4>التصنيفات</h4>
+      <a href="/android/">أندرويد</a>
+      <a href="/network/">الشبكات</a>
+      <a href="/programming/">البرمجة</a>
+      <a href="/ai/">الذكاء الاصطناعي</a>
+      <a href="/security/">الأمان الرقمي</a>
+    </div>
+  </nav>
+
+  <div class="footer-socials">
+    <a href="/#contact" aria-label="تواصل"><i class="fa-solid fa-envelope"></i></a>
+    <a href="https://wa.me/00967735383729" target="_blank" rel="noopener" aria-label="واتساب"><i class="fa-brands fa-whatsapp"></i></a>
+  </div>
+  <p class="footer-text">
+    © 2026 عالم تقني — جميع الحقوق محفوظة — تصميم وتطوير: عاصم محمد
+  </p>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="/assets/js/main.js"></script>
+<script src="/assets/js/search.js"></script>
+<!-- IndexNow يعمل الآن على الخادم بعد البناء (scripts/indexnow_notify.py) -->
+<!-- لأن التنفيذ داخل المتصفح لا يُبلِّغ عن الصفحات التي لا يزورها أحد -->
+
 </body>
 </html>
