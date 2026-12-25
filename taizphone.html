@@ -1,107 +1,158 @@
----
-layout: default
-title: "تطبيق تعز فون — دليلك المحلي الذكي للبحث في دليل الهاتف اليمني بدون إنترنت (قريباً)"
-description: "تعز فون: تطبيق أندرويد محلي للبحث في دليل الهاتف اليمني بدون إنترنت. ابحث بالاسم فتظهر جميع أرقامه، أو ابحث بالرقم فتظهر أسماء أصحابه — في جميع شركات الاتصالات اليمنية والهاتف الثابت، دون رفع أي بيانات من هاتفك."
-keywords: "تعز فون, تطبيق تعز فون, دليل الهاتف اليمني, البحث بالاسم, كاشف الأرقام, بحث بدون انترنت, تطبيق يمني, عالم تقني"
-permalink: /taizphone.html
-custom_css: /assets/css/taizphone.css
----
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تطبيق تعز فون بلاس — كاشف الأرقام اليمنية | عالم تقني</title>
+  <meta name="description" content="تطبيق تعز فون بلاس التجريبي لكشف الأرقام اليمنية بالاسم أو الرقم، يعمل بالكامل بدون إنترنت وبدون أي أذونات أو رفع للبيانات. تصميم وتطوير: عاصم محمد.">
+  <meta property="og:title" content="تطبيق تعز فون بلاس — عالم تقني">
+  <meta property="og:description" content="كاشف الأرقام اليمنية بدون إنترنت وبخصوصية تامة. الإصدار التجريبي 25/12/2026م.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://3alam-tech.netlify.app/taizphone.html">
+  <link rel="canonical" href="https://3alam-tech.netlify.app/taizphone.html">
 
-<section class="taiz-hero">
-  <!-- زر العودة إلى الصفحة الرئيسية -->
-  <div class="taiz-back">
-    <a href="{{ site.baseurl }}/">
-      <i class="fa-solid fa-arrow-right"></i> العودة إلى الصفحة الرئيسية
-    </a>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "تعز فون بلاس",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "softwareVersion": "Beta (2026-12-25)",
+    "datePublished": "2026-12-25",
+    "author": {
+      "@type": "Person",
+      "name": "عاصم محمد"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "YER"
+    },
+    "url": "https://3alam-tech.netlify.app/taizphone.html",
+    "downloadUrl": "https://t.me/alamtech3/6",
+    "description": "تطبيق كاشف الأرقام اليمنية يعمل بالكامل بدون إنترنت ولا يطلب أي أذونات ولا يرفع أي بيانات."
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #131b33;
+      --text: #eef2ff;
+      --muted: #a5b4fc;
+      --accent: #38bdf8;
+      --accent-2: #22c55e;
+      --border: rgba(255,255,255,0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 24px 16px 56px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
+    .brand { font-weight: 800; font-size: 1.25rem; color: var(--text); text-decoration: none; }
+    .nav a { color: var(--muted); text-decoration: none; margin-inline-start: 14px; font-size: 0.95rem; }
+    .hero { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 28px 22px; }
+    .badge { display: inline-block; background: rgba(34,197,94,0.16); color: #86efac; border: 1px solid rgba(34,197,94,0.35); padding: 4px 12px; border-radius: 999px; font-size: 0.9rem; font-weight: 700; }
+    h1 { margin: 14px 0 8px; font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.3; }
+    .meta { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 22px; color: var(--muted); font-size: 0.95rem; }
+    .meta span { background: rgba(255,255,255,0.05); padding: 6px 12px; border-radius: 10px; border: 1px solid var(--border); }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+    .btn { display: inline-block; padding: 12px 18px; border-radius: 12px; text-decoration: none; font-weight: 700; }
+    .btn-primary { background: var(--accent); color: #061224; }
+    .btn-secondary { background: rgba(255,255,255,0.08); color: var(--text); border: 1px solid var(--border); }
+    .section { margin-top: 24px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px; }
+    .section h2 { margin: 0 0 12px; font-size: 1.3rem; color: var(--accent); }
+    .privacy-box { border-right: 4px solid var(--accent-2); padding-inline-start: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .item { background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+    .item h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    ol { margin: 0; padding-inline-start: 20px; }
+    .share { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+    .share a { background: rgba(255,255,255,0.06); color: var(--text); border: 1px solid var(--border); padding: 8px 14px; border-radius: 10px; text-decoration: none; font-size: 0.92rem; }
+    footer { text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 34px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="https://3alam-tech.netlify.app/">عالم تقني</a>
+      <nav class="nav">
+        <a href="https://3alam-tech.netlify.app/">الرئيسية</a>
+        <a href="https://t.me/alamtech3">قناة التلجرام</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <span class="badge">متاح الآن — الإصدار التجريبي</span>
+        <h1>تطبيق تعز فون بلاس</h1>
+        <p>كاشف الأرقام اليمنية: ابحث بالاسم فتظهر جميع أرقامه، أو ابحث بالرقم فتظهر أسماء أصحابه — يعمل بالكامل بدون إنترنت وبخصوصية تامة.</p>
+
+        <div class="meta">
+          <span>تاريخ الإصدار: 25 / 12 / 2026م</span>
+          <span>تصميم وتطوير: عاصم محمد</span>
+          <span>النظام: أندرويد</span>
+        </div>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="https://t.me/alamtech3/6" target="_blank" rel="noopener">تحميل التطبيق (تلجرام)</a>
+          <a class="btn btn-secondary" href="https://drive.google.com/file/d/1F-GeJe4uz3JfKavqDolpn4Sws9eHwQgi/view?usp=drivesdk" target="_blank" rel="noopener">تحميل قواعد البيانات (Google Drive)</a>
+        </div>
+      </section>
+
+      <section class="section privacy-box">
+        <h2>خصوصيتك أولاً</h2>
+        <p>هذا التطبيق يعمل بشكل كامل بدون انترنت تطبيق لايقوم بتحميل جهات اتصالك أبداً ولايرفع اي معلومات ولا يطلب أي أذونات.</p>
+      </section>
+
+      <section class="section">
+        <h2>ماذا يقدم التطبيق؟</h2>
+        <div class="grid">
+          <div class="item">
+            <h3>بحث عبر الاسم</h3>
+            <p>إظهار أرقام الشخص في شبكات الاتصال اليمنية والهاتف الثابت ضمن قاعدة بيانات محلية.</p>
+          </div>
+          <div class="item">
+            <h3>بحث عبر الرقم</h3>
+            <p>إظهار الأسماء المرتبطة بالرقم مع توضيح الشبكة المشغّلة بشكل فوري.</p>
+          </div>
+          <div class="item">
+            <h3>أداء بلا إنترنت</h3>
+            <p>لا يحتاج إلى خوادم خارجية أو اتصال بالشبكة لإجراء عمليات البحث.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>طريقة التثبيت</h2>
+        <ol>
+          <li>حمّل التطبيق عبر تلجرام من زر «تحميل التطبيق».</li>
+          <li>حمّل ملف قواعد البيانات من Google Drive عبر زر «تحميل قواعد البيانات».</li>
+          <li>ثبّت التطبيق، ثم افتحه واختر استيراد ملف قاعدة البيانات.</li>
+          <li>ابدأ البحث بالاسم أو الرقم بدون إنترنت وبدون أي أذونات.</li>
+        </ol>
+      </section>
+
+      <section class="section">
+        <h2>شارك التطبيق</h2>
+        <div class="share">
+          <a href="https://wa.me/?text=%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%AA%D8%B9%D8%B2%20%D9%81%D9%88%D9%86%20%D8%A8%D9%84%D8%A7%D8%B3%20https%3A%2F%2F3alam-tech.netlify.app%2Ftaizphone.html" target="_blank" rel="noopener">واتساب</a>
+          <a href="https://t.me/share/url?url=https%3A%2F%2F3alam-tech.netlify.app%2Ftaizphone.html&text=%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%AA%D8%B9%D8%B2%20%D9%81%D9%88%D9%86%20%D8%A8%D9%84%D8%A7%D8%B3" target="_blank" rel="noopener">تلجرام</a>
+          <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2F3alam-tech.netlify.app%2Ftaizphone.html&text=%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%AA%D8%B9%D8%B2%20%D9%81%D9%88%D9%86%20%D8%A8%D9%84%D8%A7%D8%B3" target="_blank" rel="noopener">X</a>
+          <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2F3alam-tech.netlify.app%2Ftaizphone.html" target="_blank" rel="noopener">فيسبوك</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 عالم تقني — تصميم وتطوير: عاصم محمد
+    </footer>
   </div>
-
-  <span class="taiz-badge">ترقبوا الإصدار الأول</span>
-  <h1>تطبيق تعز فون</h1>
-  <p class="taiz-subtitle">
-    دليلك المحلي الذكي للبحث في دليل الهاتف اليمني بدون إنترنت.
-  </p>
-
-  <ul class="taiz-highlights">
-    <li>بحث عبر الاسم</li>
-    <li>بحث عبر الرقم</li>
-    <li>في جميع شركات الاتصال في اليمن والهاتف الثابت</li>
-    <li>يعمل بالكامل بدون إنترنت</li>
-  </ul>
-</section>
-
-<section style="padding-top: 0;">
-  <div class="taiz-box">
-    <h2>الإطلاق قريباً جداً</h2>
-    <p>
-      نعمل حالياً على وضع اللمسات الأخيرة وإجراء اختبارات الأداء الميدانية
-      لتقديم تطبيق استثنائي، سريع، وخالٍ من الأخطاء.
-    </p>
-
-    <div class="taiz-soon">
-      <span>⏳ قريباً — التطبيق في مرحلة اللمسات الأخيرة</span>
-    </div>
-
-    <div class="taiz-privacy">
-      <strong>🛡️ التزامنا المطلق بالخصوصية:</strong><br>
-      تطبيق تعز فون مصمم ليعمل بشكل كامل بدون إنترنت، ولن يقوم نهائياً
-      بتحميل جهات اتصالك أو رفع أي بيانات تخصك.
-    </div>
-  </div>
-
-  <h2 class="taiz-features-title">ماذا سيقدم التطبيق؟</h2>
-  <div class="taiz-features">
-    <div class="taiz-card">
-      <h3>🔍 بحث عبر الاسم</h3>
-      <p>اكتب اسم الشخص فيظهر لك التطبيق جميع أرقامه دفعة واحدة — موبايل في كل شركات الاتصالات اليمنية، إضافة إلى أرقام الهاتف الثابت.</p>
-    </div>
-    <div class="taiz-card">
-      <h3>📞 بحث عبر الرقم</h3>
-      <p>أدخل الرقم لتظهر لك أسماء أصحابه كاملة، مع معرفة الشركة المشغّلة: يمن موبايل، سبأفون، MTN، أو الهاتف الثابت.</p>
-    </div>
-    <div class="taiz-card">
-      <h3>📇 تغطية شاملة</h3>
-      <p>قاعدة بيانات محلية تجمع أرقام جميع شركات الاتصال في اليمن مع أرقام الهاتف الثابت، في مكان واحد.</p>
-    </div>
-    <div class="taiz-card">
-      <h3>⚡ أداء فائق بلا إنترنت</h3>
-      <p>يعمل التطبيق كلياً خارج التغطية، وتعتمد عمليات البحث على قواعد بيانات محلية سريعة ومضغوطة.</p>
-    </div>
-    <div class="taiz-card">
-      <h3>🔒 أمان وخصوصية تامة</h3>
-      <p>بياناتك خط أحمر. لا يتم استخدام أي خوادم خارجية، ولا جمع أو رفع أي معلومات خاصة بك مطلقاً.</p>
-    </div>
-  </div>
-
-  <div class="taiz-box" style="margin-top: 40px;">
-    <h2>كيف يعمل؟</h2>
-    <p>
-      <strong>عندك رقم وتريد اسم صاحبه:</strong> اكتب الرقم → تظهر أسماء أصحابه مع المشغل.
-    </p>
-    <p style="margin-top: 10px;">
-      <strong>عندك اسم وتريد أرقامه:</strong> اكتب الاسم → تظهر جميع أرقامه في شركات الاتصالات والهاتف الثابت.
-    </p>
-    <p style="margin-top: 10px;">
-      النتيجة فورية من قاعدة بيانات داخل هاتفك — بلا حساب، بلا تسجيل، وبلا استهلاك للبيانات بعد التثبيت.
-    </p>
-  </div>
-
-  <div class="taiz-box" style="margin-top: 40px;">
-    <h2>هل تريد إشعاراً عند الإطلاق؟</h2>
-    <p>
-      أرسل لنا رسالة واتساب وسنضيفك إلى قائمة من يصله رابط التحميل أولاً —
-      بدون أي رسائل مزعجة.
-    </p>
-    <p style="margin-top: 22px;">
-      <a class="btn btn-primary" href="https://wa.me/{{ site.whatsapp }}?text={{ 'أخبرني عند إطلاق تطبيق تعز فون' | url_encode }}" target="_blank" rel="noopener">
-        <i class="fa-brands fa-whatsapp"></i> نبّهني عند الإطلاق
-      </a>
-    </p>
-  </div>
-
-  <!-- زر عودة في أسفل الصفحة بعد التمرير -->
-  <div class="taiz-back taiz-back-bottom">
-    <a href="{{ site.baseurl }}/">
-      <i class="fa-solid fa-arrow-right"></i> العودة إلى الصفحة الرئيسية
-    </a>
-  </div>
-</section>
+</body>
+</html>
